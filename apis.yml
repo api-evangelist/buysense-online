@@ -1,0 +1,31 @@
+aid: buysense-online
+name: BuySense
+description: 'BuySense is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/buysense-online/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-23'
+modified: '2026-12-23'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://buysense.online/developers
+- type: Documentation
+  url: https://buysense.online/developers/docs
+x-submission-notes: 'OWNER SUBMISSION. Product search with live offers, buy-now-or-wait price check, supplier
+  quote comparison by total cost, and RFQs. OpenAPI: https://buysense.online/openapi.json . llms.txt:
+  https://buysense.online/llms.txt . Remote MCP server (Streamable HTTP): https://buysense.online/api/mcp
+  , listed in the official'
+x-submission-probe: 2026-12-23 root 200 246683 0 -> buysense.online/; invented path 404; /openapi.json
+  200; /llms.txt 200
